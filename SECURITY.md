@@ -2,16 +2,21 @@
 
 ## Supported versions
 
-Only the latest release is supported with security updates.
+| Version  | Supported |
+| -------- | --------- |
+| latest   | ✅        |
+| < latest | ❌        |
+
+Only the latest release of `fabiocicerchia-cosign-verify-init` receives security fixes.
 
 ## Reporting a vulnerability
 
-Please do **not** open a public issue for security problems.
+**Do not open a public issue for security problems.**
 
 Report privately through
 [GitHub Security Advisories](https://github.com/fabiocicerchia/cosign-verify-init/security/advisories/new)
 (preferred), or email **<info@fabiocicerchia.it>**.
 
-Please include a description, reproduction steps, and impact. You will get an
-acknowledgement within a few days, and a fix or a mitigation plan as soon as
-possible after triage.
+Please include a description, reproduction steps, and impact. We aim to
+acknowledge within 48 hours and to ship a fix or mitigation as soon as
+practical, keeping you updated along the way.
