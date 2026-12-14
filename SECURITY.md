@@ -7,7 +7,7 @@
 | latest   | ✅        |
 | < latest | ❌        |
 
-Only the latest release of `fabiocicerchia-cosign-verify-init` receives security fixes.
+Only the latest release of `cosign-verify-init` receives security fixes.
 
 ## Reporting a vulnerability
 
