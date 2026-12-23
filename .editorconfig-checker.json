@@ -1,6 +1,10 @@
 {
   "Exclude": [
-    "^LICENSE$"
+    "^LICENSE$",
+    "(^|/)specs/\\.atlas-specs\\.json$",
+    "^docs/index\\.html$",
+    "^reports/",
+    "^manifests/example-deployment\\.yaml$"
   ],
   "Disable": {
     "IndentSize": true
