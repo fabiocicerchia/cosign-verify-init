@@ -4,3 +4,13 @@
 # reports/ holds committed gandalf output: JSON full of hex fingerprints, where
 # `...caf12754...` and `...4ba7112e...` read as `calf` and `by`/`be`.
 extend-exclude = ["reports/"]
+
+[default]
+# A SHA-shaped link label (`[e93ba88]`) is not prose; AGENTS.md quotes one.
+extend-ignore-re = ["\\[[0-9a-f]{7,40}\\]"]
+
+[default.extend-words]
+# The vim modeline `set noet` (`noexpandtab`), quoted in AGENTS.md. Not "note".
+noet = "noet"
+# Neovim's `:enew`, which opens an empty buffer. Not a misspelt "new".
+enew = "enew"

@@ -26,7 +26,10 @@ for IMAGE in $VERIFY_IMAGES; do
         exit 64
       }
       ;;
-    *) echo "cosign-verify-init: mutable image reference refused: $IMAGE; use repository@sha256:<digest>" >&2; exit 64 ;;
+    *)
+      echo "cosign-verify-init: mutable image reference refused: $IMAGE; use repository@sha256:<digest>" >&2
+      exit 64
+      ;;
   esac
 done
 
